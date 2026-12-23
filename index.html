@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Karina Santos Espaço de Beleza</title>
+<meta name="description" content="Um talento que atravessa gerações. Noivas, penteados e procedimentos capilares. Agende seu horário.">
+<meta property="og:type" content="website"><meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="Karina Santos Espaço de Beleza">
+<meta property="og:description" content="Um talento que atravessa gerações. Agende seu horário!">
+<meta property="og:url" content="https://karinasantos.vercel.app/">
+<meta property="og:image" content="https://karinasantos.vercel.app/og.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@500;600&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--marmore:#e7d9c3;--ouro:#765728;--ouro2:#b08d52;--claro:#e6cb94;--creme:#fbf4e6;--tinta:#4a371b}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:Jost,sans-serif;font-weight:300;line-height:1.6;color:var(--tinta);background:var(--marmore) url(img/marmore.jpg) repeat;background-size:1344px auto;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}a:focus-visible{outline:3px solid #d9a94a;outline-offset:3px}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.caps{text-transform:uppercase;letter-spacing:.3em;font-size:.78rem;font-weight:400}
+.star{width:14px;height:14px;flex:none;color:var(--ouro2)}
+.topo{display:flex;align-items:center;gap:14px;padding-top:26px}
+.topo i,h2 i,.fim i{flex:1;height:1px;background:var(--ouro2);opacity:.7}
+nav{display:flex;flex-direction:column;text-align:right;line-height:1.7;font-size:.68rem}nav a{text-decoration:none}
+.marca{position:relative;z-index:1;margin:0 -24px}@media(min-width:1240px){.marca{margin:0 -80px}}
+.marca img{width:100%}
+.hero{display:grid;grid-template-columns:.85fr 1.15fr;gap:20px}
+.info{padding:28px 0 44px;align-self:center}
+.orn{display:flex;align-items:center;gap:8px;margin-bottom:20px;color:var(--ouro2)}.orn i{width:90px;height:1px;background:currentColor}
+h1{font-family:'Cormorant Garamond',serif;font-weight:600;font-size:clamp(1.25rem,2.4vw,1.6rem);letter-spacing:.14em;text-transform:uppercase;line-height:1.45;margin-bottom:22px}
+.frase{border-left:2px solid var(--ouro2);padding-left:18px;max-width:330px;font-size:1.08rem}
+.assina{font-family:Allura,cursive;font-size:2.1rem;line-height:1.3;color:var(--ouro);margin-top:22px}
+.palco{position:relative;align-self:end;aspect-ratio:600/620;margin-top:-135px;z-index:2;pointer-events:none}
+.palco::before{content:"";position:absolute;left:4%;right:6%;top:24%;bottom:0;border-radius:999px 999px 0 0;background:radial-gradient(circle at 50% 30%,#8d6c38,var(--ouro) 70%);border:3px solid var(--claro);border-bottom:0;box-shadow:0 0 0 6px var(--marmore),0 0 0 7px var(--ouro2)}
+.palco .duo{position:absolute;bottom:0;left:5%;width:88%}
+.flor{position:absolute;right:-4%;bottom:0;width:27%;color:var(--claro);filter:drop-shadow(0 1px 1px #4a371b88)}
+.escura{background:var(--ouro) radial-gradient(ellipse at 50% 0,#88672f,transparent 70%);color:var(--creme);padding:52px 0 60px}
+section.clara{padding:58px 0}
+h2{display:flex;align-items:center;justify-content:center;gap:12px;font-family:'Cormorant Garamond',serif;font-weight:500;font-size:clamp(1.45rem,4vw,2.3rem);letter-spacing:.22em;text-transform:uppercase;text-align:center;line-height:1.2;margin-bottom:22px}
+.texto{max-width:700px;margin:0 auto 32px;text-align:center}
+.grid{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+figure{width:calc((100% - 16px)/2);border:1px solid var(--ouro2);padding:5px}
+.escura figure{border-color:var(--claro)}
+figure img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+@media(min-width:720px){.tres figure{width:calc((100% - 32px)/3)}.cinco figure{width:calc((100% - 64px)/5)}}
+.fund{display:grid;grid-template-columns:1fr 40px 1.1fr;gap:28px;align-items:center}
+.fund .moldura{justify-self:center;width:100%;max-width:400px;border:1px solid var(--ouro2);padding:10px;border-radius:999px 999px 0 0}
+.fund .moldura img{width:100%;aspect-ratio:423/596;object-fit:cover;border-radius:999px 999px 0 0}
+.divisor{align-self:stretch;display:flex;flex-direction:column;align-items:center;gap:10px}.divisor i{flex:1;width:1px;background:var(--ouro2)}
+.fund h2{justify-content:flex-start;text-align:left;letter-spacing:.1em}
+.anos{font-family:Allura,cursive;font-size:2rem;line-height:1.3;color:var(--ouro);margin-bottom:16px}
+.agenda{display:grid;grid-template-columns:240px 1fr 230px;gap:36px;align-items:center}
+.circulo{position:relative;justify-self:center;width:230px}
+.circulo img{width:100%;aspect-ratio:1;object-fit:cover;border:1px solid var(--claro);padding:8px}
+.agenda h2 i,.agenda h2 .star{display:none}.agenda h2{justify-content:flex-start;text-align:left;letter-spacing:.14em;font-size:clamp(1.4rem,3vw,1.9rem);margin-bottom:8px}
+ul{list-style:none;margin-top:18px;display:grid;gap:10px}
+li a{display:flex;align-items:center;gap:14px;text-decoration:none;border:1px solid #e6cb9477;border-radius:999px;padding:8px 18px 8px 8px}
+li a:hover{background:#fbf4e61a}
+li svg{width:34px;height:34px;flex:none;border:1px solid var(--claro);border-radius:50%;padding:6px;color:var(--claro)}
+blockquote{border-left:1px solid var(--claro);padding-left:26px;font-family:'Cormorant Garamond',serif;font-size:1.55rem;line-height:1.4}
+blockquote::before{content:"“";display:block;font-size:3.4rem;line-height:.8;color:var(--claro)}
+.fim{display:flex;align-items:center;gap:12px;padding-top:26px;text-align:center}
+footer{text-align:center;padding-bottom:28px}
+.credito{display:inline-block;margin-top:14px;color:#a34a00;font-weight:700;font-size:.85rem}
+#agendar{padding:56px 0}
+.agenda{grid-template-columns:300px 1fr 220px;gap:28px 36px;align-items:stretch}
+.agenda h2{grid-column:1/-1;justify-content:center;text-align:center;margin:0}
+.circulo{width:300px;height:300px}.circulo img{height:100%}
+.agenda ul{margin:0;height:300px;grid-template-rows:repeat(4,1fr)}.agenda li a{height:100%;line-height:1.4}
+.agenda blockquote{display:flex;flex-direction:column;justify-content:center}
+@media(min-width:720px) and (max-width:959px){.agenda{grid-template-columns:300px 1fr}.agenda blockquote{grid-column:1/-1;border:0;padding:0;text-align:center}}
+@media(max-width:719px){
+.agenda{grid-template-columns:1fr!important}.agenda ul{height:auto;grid-template-rows:none}
+.marca{margin:4px -44px 0}header{overflow:hidden}
+.hero{grid-template-columns:1fr}.palco{order:-1;margin:-40px -10px 0}
+.info{padding:30px 0 40px}
+.fund,.agenda{grid-template-columns:1fr}.divisor{display:none}
+.fund h2,.agenda h2{justify-content:center;text-align:center}.col{text-align:center}li a{text-align:left}
+blockquote{border:0;padding:0;text-align:center}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* transições */
+main section{position:relative}
+.escura{box-shadow:0 0 42px 12px #76572873;z-index:1}
+main section::before{content:"";position:absolute;top:0;left:10%;right:10%;height:1px;background:linear-gradient(90deg,#0000,var(--claro),#0000);transform:scaleX(0);transition:transform 1.4s ease}
+main section.vis::before{transform:scaleX(1)}
+.js .rv{opacity:0;transform:translateY(34px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--d,0s)}
+.js figure.rv,.js .moldura.rv,.js .circulo.rv,.js .marca.rv{transform:translateY(34px) scale(.93)}
+.js .rv.on{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){.js .rv{opacity:1;transform:none!important;transition:none}main section::before{transition:none;transform:none}}
+/* tela cheia */
+.zoom{cursor:zoom-in;pointer-events:auto}.zoom:focus-visible{outline:3px solid #d9a94a;outline-offset:3px}
+#luz{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;border:0;padding:12px;background:#140f08f7;color:var(--creme)}
+#luz[open]{display:grid;grid-template-rows:48px minmax(0,1fr) 56px;grid-template-columns:100%;gap:10px}
+#luz img{width:100%;height:100%;object-fit:contain}
+#luz button{width:48px;height:48px;border-radius:50%;border:1px solid var(--claro);background:none;color:var(--creme);font-size:1.5rem;line-height:1;cursor:pointer}
+#luz .x{justify-self:end}
+#luz .nav{display:flex;justify-content:center;align-items:center;gap:28px;letter-spacing:.2em;font-size:.85rem}
+#luz .nav [hidden]{display:none}
+html:has(#luz[open]){overflow:hidden}
+</style></head><body>
+<header class="wrap">
+<div class="topo"><p class="caps">Espaço de beleza</p><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><nav class="caps" aria-label="Seções"><a href="#noivas">Noivas</a><a href="#penteados">Penteados</a><a href="#procedimentos">Cabelos</a></nav></div>
+<div class="marca"><img src="img/logo.webp" alt="Karina Santos" width="1584" height="660"></div>
+<div class="hero">
+<div class="info"><div class="orn"><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></div>
+<h1>Um talento que atravessa gerações.</h1>
+<p class="frase">A arte de cuidar da beleza, passada de mãe para filha.</p>
+<p class="assina">Karina Santos e Ana Beatriz Santos</p></div>
+<div class="palco"><svg class="flor" viewBox="0 0 170 430" fill="none" stroke="currentColor" stroke-width="1.1" aria-hidden="true"><path d="M70 430C80 340 95 290 100 255M100 255C110 180 140 110 150 30M86 330C120 310 140 280 146 245"/><path transform="translate(150 30) rotate(-80) scale(1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(143 70) rotate(-135) scale(1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(137 92) rotate(-35) scale(1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(127 135) rotate(-140) scale(1.1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(120 160) rotate(-25) scale(1.1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(146 245) rotate(-60) scale(1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(122 305) rotate(-5) scale(1)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(82 360) rotate(-145) scale(1.2)" d="M0 0C8-10 24-10 34 0C24 10 8 10 0 0ZM0 0H26"/><path transform="translate(98 255) rotate(0) scale(1.25)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(98 255) rotate(72) scale(1.25)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(98 255) rotate(144) scale(1.25)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(98 255) rotate(216) scale(1.25)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(98 255) rotate(288) scale(1.25)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><circle cx="98" cy="255" r="6.25"/><path transform="translate(58 352) rotate(0) scale(0.7)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(58 352) rotate(72) scale(0.7)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(58 352) rotate(144) scale(0.7)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(58 352) rotate(216) scale(0.7)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><path transform="translate(58 352) rotate(288) scale(0.7)" d="M0 0C-22-16-18-46 0-52C18-46 22-16 0 0ZM0-6V-34"/><circle cx="58" cy="352" r="3.5"/></svg><img class="duo" src="img/duo.webp" alt="Karina Santos e Ana Beatriz Santos" width="1187" height="1261"></div>
+</div></header>
+<main>
+<section class="escura" id="noivas"><div class="wrap"><h2><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><span>Noivas</span><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></h2>
+<p class="texto">Cada noiva que passa por nossas mãos carrega consigo uma história, um sonho e uma expectativa única, e é uma alegria imensa poder contribuir para que ela se sinta ainda mais linda, confiante e especial nesse dia tão esperado.</p>
+<div class="grid tres"><figure><img src="img/noiva1.jpg" alt="Noiva 1" loading="lazy" width="900" height="1125"></figure><figure><img src="img/noiva2.jpg" alt="Noiva 2" loading="lazy" width="900" height="1125"></figure><figure><img src="img/noiva3.jpg" alt="Noiva 3" loading="lazy" width="900" height="1125"></figure><figure><img src="img/noiva4.jpg" alt="Noiva 4" loading="lazy" width="900" height="1125"></figure><figure><img src="img/noiva5.jpg" alt="Noiva 5" loading="lazy" width="900" height="1125"></figure><figure><img src="img/noiva6.jpg" alt="Noiva 6" loading="lazy" width="900" height="1125"></figure></div></div></section>
+<section class="clara" id="penteados"><div class="wrap"><h2><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><span>Penteados</span><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></h2><div class="grid tres"><figure><img src="img/penteado1.jpg" alt="Penteado 1" loading="lazy" width="900" height="1125"></figure><figure><img src="img/penteado2.jpg" alt="Penteado 2" loading="lazy" width="900" height="1125"></figure><figure><img src="img/penteado3.jpg" alt="Penteado 3" loading="lazy" width="900" height="1125"></figure><figure><img src="img/penteado4.jpg" alt="Penteado 4" loading="lazy" width="900" height="1125"></figure><figure><img src="img/penteado5.jpg" alt="Penteado 5" loading="lazy" width="900" height="1125"></figure><figure><img src="img/penteado6.jpg" alt="Penteado 6" loading="lazy" width="900" height="1125"></figure></div></div></section>
+<section class="escura" id="procedimentos"><div class="wrap"><h2><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><span>Procedimentos capilares</span><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></h2><div class="grid cinco"><figure><img src="img/cabelo1.jpg" alt="Procedimento capilar 1" loading="lazy" width="900" height="1125"></figure><figure><img src="img/cabelo2.jpg" alt="Procedimento capilar 2" loading="lazy" width="900" height="1125"></figure><figure><img src="img/cabelo3.jpg" alt="Procedimento capilar 3" loading="lazy" width="900" height="1125"></figure><figure><img src="img/cabelo4.jpg" alt="Procedimento capilar 4" loading="lazy" width="900" height="1125"></figure><figure><img src="img/cabelo5.jpg" alt="Procedimento capilar 5" loading="lazy" width="900" height="1125"></figure></div></div></section>
+<section class="clara" id="fundadora"><div class="wrap fund">
+<div class="moldura"><img src="img/fundadora.jpg" alt="Karina Santos, fundadora" loading="lazy" width="423" height="596"></div>
+<div class="divisor" aria-hidden="true"><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></div>
+<div class="col"><h2><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><span>Karina Santos</span><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></h2><p class="anos">Há mais de 29 anos na área da beleza!</p>
+<p>Não existe satisfação maior do que ver o brilho nos olhos de uma mulher ao se olhar no espelho e se sentir ainda mais incrível! É um privilégio fazer parte desses momentos. Mais do que realçar a beleza, amamos fazer parte dessas memórias e transformar cada detalhe em algo inesquecível.</p></div>
+</div></section>
+<section class="escura" id="agendar"><div class="wrap agenda">
+<h2><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><span>Agende seu horário!</span><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></h2>
+<div class="circulo"><img src="img/agenda.jpg" alt="Cliente com cabelo ruivo longo" loading="lazy" width="800" height="800"></div>
+<ul>
+<li><a href="https://wa.me/message/34A5QDGHICAGK1" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8 18.700Z"/><path d="M9 8.500c0 3.500 3 6.500 6.500 6.500l.8-1.600-2.300-1-1 1c-1.400-.6-2.300-1.500-2.900-2.900l1-1-1-2.300Z"/></svg><span>Agendar pelo WhatsApp</span></a></li><li><a href="https://www.instagram.com/espacokarinasantos/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5"/><circle cx="12" cy="12" r="3.6"/><circle cx="16.6" cy="7.4" r=".6"/></svg><span>@espacokarinasantos</span></a></li><li><a href="https://maps.app.goo.gl/ykZ7NG7x9mqoAP1n6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Ver no Google Maps</span></a></li>
+<li><a href="https://maps.app.goo.gl/ykZ7NG7x9mqoAP1n6" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" aria-hidden="true"><path d="M12 21s-7-6.200-7-11.500a7 7 0 0 1 14 0C19 14.800 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5"/></svg><span>Rua Doutor Fernando Falleiros de Lima, 2738, Centro · CEP 14400-820</span></a></li></ul>
+<blockquote>Um talento que atravessa gerações.</blockquote>
+</div></section>
+</main>
+<footer class="wrap"><div class="fim caps"><i></i><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><span>Karina Santos · Espaço de beleza</span><svg class="star" viewBox="0 0 20 20" aria-hidden="true"><path d="M10 0Q11 9 20 10Q11 11 10 20Q9 11 0 10Q9 9 10 0Z" fill="currentColor"/></svg><i></i></div>
+<a class="credito" href="https://wa.me/5513996884284" target="_blank" rel="noopener">Página criada por Logotop Design</a></footer>
+<script>
+if("IntersectionObserver" in window){
+document.documentElement.classList.add("js");
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add(e.target.tagName==="SECTION"?"vis":"on");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".topo,.marca,.info>*,.palco,h2,.texto,figure,.moldura,.divisor,.col>p,.circulo,#agendar li,blockquote").forEach(el=>{
+el.classList.add("rv");
+const i=[...el.parentNode.children].indexOf(el);el.style.setProperty("--d",(i%5)*.12+"s");io.observe(el)});
+document.querySelectorAll("main section").forEach(s=>io.observe(s));
+}
+</script>
+<dialog id="luz" aria-label="Foto em tela cheia">
+<button class="x" type="button" aria-label="Fechar">×</button><img alt="">
+<div class="nav"><button class="ant" type="button" aria-label="Foto anterior">‹</button><span></span><button class="prox" type="button" aria-label="Próxima foto">›</button></div></dialog>
+<script>
+(()=>{
+const d=document.getElementById("luz"),im=d.querySelector("img"),n=d.querySelector("span");
+let grupo=[],i=0,x0=null;
+const full=e=>/\/(noiva|penteado|cabelo|agenda)/.test(e.getAttribute("src"))?e.getAttribute("src").replace("img/","img/full/"):e.getAttribute("src");
+const mostra=k=>{i=(k+grupo.length)%grupo.length;im.src=full(grupo[i]);im.alt=grupo[i].alt;n.textContent=(i+1)+" / "+grupo.length;d.querySelector(".nav").style.visibility=grupo.length>1?"visible":"hidden"};
+document.querySelectorAll(".palco .duo,.grid img,.moldura img,.circulo img").forEach(el=>{
+el.classList.add("zoom");el.tabIndex=0;el.setAttribute("role","button");
+const abre=()=>{grupo=[...(el.closest(".grid")||el.parentNode).querySelectorAll("img.zoom")];mostra(grupo.indexOf(el));d.showModal()};
+el.addEventListener("click",abre);
+el.addEventListener("keydown",ev=>{if(ev.key==="Enter"||ev.key===" "){ev.preventDefault();abre()}})});
+d.querySelector(".x").onclick=()=>d.close();
+d.querySelector(".ant").onclick=()=>mostra(i-1);
+d.querySelector(".prox").onclick=()=>mostra(i+1);
+d.addEventListener("click",ev=>{if(ev.target!==im&&!ev.target.closest("button"))d.close()});
+d.addEventListener("keydown",ev=>{if(grupo.length>1&&ev.key==="ArrowLeft")mostra(i-1);if(grupo.length>1&&ev.key==="ArrowRight")mostra(i+1)});
+im.addEventListener("touchstart",ev=>x0=ev.touches[0].clientX,{passive:true});
+im.addEventListener("touchend",ev=>{const dx=ev.changedTouches[0].clientX-x0;if(grupo.length>1&&Math.abs(dx)>50)mostra(i+(dx<0?1:-1))});
+})();
+</script>
+</body></html>
